@@ -1,0 +1,140 @@
+month,customer,segment,product,discount,proteins_delivered
+1,Pharma A,Pharma,Expression check,0.1,268
+1,Pharma A,Pharma,Binding screen,0.1,186
+1,Pharma A,Pharma,Developability panel,0.1,96
+1,Pharma B,Pharma,Expression check,0.15,55
+1,Pharma B,Pharma,Binding screen,0.15,292
+1,AI Lab A,AI lab,Developability panel,0.25,318
+1,AI Lab B,AI lab,Expression check,0.35,172
+1,Techbio A,Techbio,Expression check,0.05,332
+1,Techbio A,Techbio,Developability panel,0.05,125
+1,Techbio B,Techbio,Expression check,0.2,260
+1,Techbio B,Techbio,Developability panel,0.2,189
+1,Academic A,Academic,Expression check,0.4,359
+1,Academic B,Academic,Developability panel,0.3,370
+2,Pharma A,Pharma,Expression check,0.1,303
+2,AI Lab A,AI lab,Developability panel,0.25,377
+2,AI Lab B,AI lab,Expression check,0.35,186
+2,AI Lab B,AI lab,Binding screen,0.35,56
+2,AI Lab B,AI lab,Developability panel,0.35,138
+2,Techbio A,Techbio,Expression check,0.05,339
+2,Techbio A,Techbio,Developability panel,0.05,167
+2,Academic A,Academic,Expression check,0.4,316
+2,Academic A,Academic,Binding screen,0.4,272
+2,Academic A,Academic,Developability panel,0.4,231
+2,Academic B,Academic,Expression check,0.3,194
+3,Pharma A,Pharma,Expression check,0.1,268
+3,Pharma A,Pharma,Binding screen,0.1,199
+3,Pharma A,Pharma,Developability panel,0.1,238
+3,Pharma B,Pharma,Expression check,0.15,261
+3,Pharma B,Pharma,Binding screen,0.15,322
+3,AI Lab B,AI lab,Expression check,0.35,135
+3,Techbio A,Techbio,Developability panel,0.05,67
+3,Techbio B,Techbio,Expression check,0.2,231
+3,Techbio B,Techbio,Binding screen,0.2,175
+3,Techbio B,Techbio,Developability panel,0.2,174
+3,Academic B,Academic,Expression check,0.3,284
+3,Academic B,Academic,Developability panel,0.3,195
+4,Pharma A,Pharma,Binding screen,0.1,208
+4,Pharma B,Pharma,Binding screen,0.15,189
+4,AI Lab A,AI lab,Developability panel,0.25,159
+4,AI Lab B,AI lab,Expression check,0.35,365
+4,AI Lab B,AI lab,Developability panel,0.35,120
+4,Techbio A,Techbio,Expression check,0.05,315
+4,Techbio B,Techbio,Binding screen,0.2,68
+4,Academic A,Academic,Binding screen,0.4,193
+4,Academic B,Academic,Expression check,0.3,27
+4,Academic B,Academic,Binding screen,0.3,308
+5,Pharma A,Pharma,Expression check,0.1,73
+5,Pharma A,Pharma,Binding screen,0.1,241
+5,AI Lab B,AI lab,Expression check,0.35,321
+5,AI Lab B,AI lab,Binding screen,0.35,84
+5,AI Lab B,AI lab,Developability panel,0.35,189
+5,Techbio A,Techbio,Expression check,0.05,151
+5,Techbio A,Techbio,Developability panel,0.05,178
+5,Techbio B,Techbio,Expression check,0.2,203
+5,Academic A,Academic,Binding screen,0.4,81
+5,Academic B,Academic,Developability panel,0.3,237
+6,Pharma A,Pharma,Developability panel,0.1,23
+6,Pharma B,Pharma,Binding screen,0.15,360
+6,AI Lab A,AI lab,Expression check,0.25,65
+6,AI Lab A,AI lab,Binding screen,0.25,126
+6,AI Lab A,AI lab,Developability panel,0.25,376
+6,AI Lab B,AI lab,Binding screen,0.35,312
+6,Techbio A,Techbio,Binding screen,0.05,227
+6,Techbio A,Techbio,Developability panel,0.05,160
+6,Techbio B,Techbio,Expression check,0.2,386
+6,Techbio B,Techbio,Binding screen,0.2,140
+6,Academic A,Academic,Expression check,0.4,364
+6,Academic A,Academic,Binding screen,0.4,117
+6,Academic B,Academic,Developability panel,0.3,77
+7,Pharma A,Pharma,Expression check,0.1,358
+7,Pharma A,Pharma,Binding screen,0.1,104
+7,Pharma A,Pharma,Developability panel,0.1,359
+7,Pharma B,Pharma,Binding screen,0.15,147
+7,AI Lab A,AI lab,Binding screen,0.25,271
+7,AI Lab B,AI lab,Expression check,0.35,380
+7,AI Lab B,AI lab,Developability panel,0.35,111
+7,Techbio A,Techbio,Developability panel,0.05,293
+7,Techbio B,Techbio,Developability panel,0.2,352
+7,Academic A,Academic,Expression check,0.4,209
+7,Academic B,Academic,Developability panel,0.3,210
+8,Pharma A,Pharma,Binding screen,0.1,372
+8,Pharma A,Pharma,Developability panel,0.1,283
+8,Pharma B,Pharma,Binding screen,0.15,29
+8,Pharma B,Pharma,Developability panel,0.15,291
+8,AI Lab A,AI lab,Developability panel,0.25,50
+8,AI Lab B,AI lab,Developability panel,0.35,171
+8,Techbio A,Techbio,Expression check,0.05,217
+8,Techbio A,Techbio,Binding screen,0.05,128
+8,Techbio B,Techbio,Expression check,0.2,76
+8,Academic A,Academic,Binding screen,0.4,260
+8,Academic A,Academic,Developability panel,0.4,88
+8,Academic B,Academic,Expression check,0.3,374
+8,Academic B,Academic,Developability panel,0.3,341
+9,Pharma A,Pharma,Binding screen,0.1,26
+9,Pharma A,Pharma,Developability panel,0.1,195
+9,Pharma B,Pharma,Expression check,0.15,108
+9,Pharma B,Pharma,Binding screen,0.15,374
+9,Pharma B,Pharma,Developability panel,0.15,349
+9,AI Lab B,AI lab,Expression check,0.35,385
+9,Techbio A,Techbio,Binding screen,0.05,349
+9,Techbio A,Techbio,Developability panel,0.05,384
+9,Techbio B,Techbio,Binding screen,0.2,60
+9,Academic A,Academic,Expression check,0.4,141
+9,Academic A,Academic,Developability panel,0.4,137
+10,Pharma B,Pharma,Developability panel,0.15,216
+10,AI Lab A,AI lab,Developability panel,0.25,278
+10,AI Lab B,AI lab,Expression check,0.35,321
+10,Techbio A,Techbio,Developability panel,0.05,343
+10,Academic A,Academic,Expression check,0.4,359
+10,Academic A,Academic,Binding screen,0.4,58
+10,Academic B,Academic,Expression check,0.3,281
+10,Academic B,Academic,Binding screen,0.3,57
+10,Academic B,Academic,Developability panel,0.3,111
+11,Pharma A,Pharma,Expression check,0.1,392
+11,Pharma A,Pharma,Binding screen,0.1,258
+11,Pharma A,Pharma,Developability panel,0.1,264
+11,Pharma B,Pharma,Binding screen,0.15,142
+11,Pharma B,Pharma,Developability panel,0.15,215
+11,AI Lab A,AI lab,Developability panel,0.25,114
+11,Techbio B,Techbio,Developability panel,0.2,121
+11,Academic A,Academic,Binding screen,0.4,274
+11,Academic B,Academic,Binding screen,0.3,368
+11,Academic B,Academic,Developability panel,0.3,205
+12,Pharma A,Pharma,Expression check,0.1,267
+12,Pharma A,Pharma,Binding screen,0.1,311
+12,Pharma B,Pharma,Expression check,0.15,260
+12,Pharma B,Pharma,Developability panel,0.15,211
+12,AI Lab A,AI lab,Binding screen,0.25,347
+12,AI Lab B,AI lab,Expression check,0.35,240
+12,AI Lab B,AI lab,Binding screen,0.35,52
+12,Techbio A,Techbio,Expression check,0.05,84
+12,Techbio A,Techbio,Binding screen,0.05,324
+12,Techbio A,Techbio,Developability panel,0.05,398
+12,Techbio B,Techbio,Expression check,0.2,322
+12,Techbio B,Techbio,Developability panel,0.2,39
+12,Academic A,Academic,Expression check,0.4,56
+12,Academic A,Academic,Developability panel,0.4,22
+12,Academic B,Academic,Binding screen,0.3,237
+12,Academic B,Academic,Developability panel,0.3,369
