@@ -65,26 +65,32 @@ class ForecastAssumptions:
     months: int = 36
     starting_cash: float = 35_000_000.0
     # Demand: proteins ordered in month 1 and monthly growth.
-    demand_month_1: int = 2_500
+    demand_month_1: int = 3_000
     demand_growth_monthly: float = 0.06
-    # Capacity: proteins the lab can process per month per "lab line"
-    # (one set of instruments), at the planned utilisation.
-    capacity_per_line: int = 4_000
+    # Capacity: proteins one "lab line" (one set of instruments) can process per month,
+    # at the planned utilisation. Processed, not delivered: failed proteins use capacity too.
+    capacity_per_line: int = 5_000
     lines_at_start: int = 1
     # Month in which each new lab line comes online (one entry per extra line).
     new_line_months: tuple = (7, 16, 25)
     line_capex: float = 640_000.0          # cost of one line of instruments if bought
-    line_lease_per_month: float = 15_500.0 # cost of one line if leased
+    line_lease_per_month: float = 15_500.0 # cost of one line if leased (maintenance included)
     lease_lines: bool = False              # True: lease new lines, False: buy them
-    # Pricing and mix.
-    average_price: float = 280.0           # CHF per protein billed, after discounts
+    # Pricing (customers pay per protein delivered).
+    average_price: float = 280.0           # CHF per protein delivered, after discounts
     price_change_yearly: float = -0.05     # price pressure each year
-    # Costs.
-    variable_cost_per_protein: float = 0.0 # filled from the unit cost model if 0
-    lab_fixed_cost_per_line: float = 45_000.0   # rent, utilities, maintenance per line per month
-    headcount_start: int = 25
-    headcount_end: int = 60
+    # Lab costs.
+    materials_cost_per_ordered: float = 0.0     # filled from the unit cost model if 0
+    lab_fixed_cost_per_line: float = 40_200.0   # rent and utilities per line per month
+    maintenance_per_line: float = 4_800.0       # owned lines only; a lease includes it
+    # People. Lab staff are derived from volume and sit in COGS; everyone else is OPEX.
+    productive_hours_per_lab_fte: float = 165.0 # hands-on hours per lab FTE per month
+    other_headcount_start: int = 20
+    other_headcount_end: int = 48
     cost_per_fte_month: float = 14_000.0   # salary + social charges + benefits
+    # Other spending.
+    rd_platform_month_1: float = 430_000.0 # platform R&D (automation, ML, assay development)
+    rd_platform_growth_monthly: float = 0.02
     other_opex_month: float = 150_000.0    # software, travel, external advisers
     # Working capital.
     dso_days: int = 45                     # days customers take to pay
