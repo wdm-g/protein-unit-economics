@@ -26,7 +26,9 @@ cells = [
  code("pd.DataFrame({m: {p: price_floor(p, m) for p in ['Expression check','Binding screen','Developability panel']} for m in [0.3, 0.5]}).add_prefix('floor at margin ')"),
  md("## 5. 36-month forecast: capacity -> revenue -> cash -> runway"),
  code("results = run_scenarios()\nscenario_summary(results)"),
- code("results['base'][['lines','demand','capacity','delivered','revenue','gross_margin_pct','opex','ebitda','cash']].iloc[::3]"),
+ code("results['base'][['lines','demand','capacity','processed','delivered','utilisation','lab_fte','other_fte','revenue','cost_per_delivered','gross_margin_pct','opex','ebitda','cash']].iloc[::3]"),
+ md("Capacity counts proteins **processed**: failed proteins use the lab too. Lab staff are derived from volume and costed once, in COGS. "
+    "When a new line comes online, utilisation drops and the cost per delivered protein jumps."),
  md("## 6. Lease or buy the next lab line?"),
  code("res = compare()\nres"),
  code("print(f\"Leasing and buying cost the same at a discount rate of {breakeven_discount_rate():.1%}. \"\n"
